@@ -1,0 +1,6 @@
+{
+  "name": "PreopRisk",
+  "description": "Калькулятор предоперационной стратификации риска: шкалы ASA, Lee (RCRI), Caprini, Mallampati и тактика антитромботической терапии.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

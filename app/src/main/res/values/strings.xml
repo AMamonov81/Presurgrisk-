@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PreopRisk</string>
+    <string name="top_bar_title">Предоперационный риск</string>
+    <string name="top_bar_subtitle">ASA • Lee • Caprini • Mallampati • Антитромботики</string>
+    <string name="action_reset">Сбросить</string>
+    <string name="action_copy_summary">Копировать оценку</string>
+    <string name="action_share_summary">Отправить</string>
+    <string name="toast_copied">Итоговая оценка скопирована</string>
+    <string name="share_subject">Предоперационная стратификация риска</string>
+    <string name="share_chooser_title">Поделиться оценкой</string>
+    <string name="dialog_reset_title">Очистить анкету?</string>
+    <string name="dialog_reset_message">Все выбранные баллы и данные по препаратам будут сброшены.</string>
+    <string name="dialog_reset_confirm">Сбросить</string>
+    <string name="dialog_reset_cancel">Отмена</string>
+
+    <string name="section_asa_title">1. ASA (физический статус)</string>
+    <string name="section_lee_title">2. Индекс Lee (RCRI) — кардиальный риск</string>
+    <string name="section_lee_hint">Интерпретация: 0 — очень низкий, 1 — низкий, 2 — умеренный, ≥3 — высокий риск.</string>
+    <string name="section_caprini_title">3. Шкала Caprini (риск ВТЭО)</string>
+    <string name="section_caprini_age_label">Возраст (выберите одну категорию):</string>
+    <string name="section_caprini_hint">Интерпретация: 0–2 низкий, 3–4 умеренный, 5–6 высокий, ≥7 очень высокий.</string>
+    <string name="section_mallampati_title">4. Mallampati (трудные дыхательные пути)</string>
+    <string name="section_antithrombotic_title">5. Антитромботическая терапия</string>
+    <string name="section_antithrombotic_note">*Зависит от клиренса креатинина и геморрагического риска операции.</string>
+
+    <string name="field_dose">Доза</string>
+    <string name="field_last_intake">Последний приём</string>
+    <string name="cd_select_date">Выбрать дату</string>
+    <string name="dialog_date_confirm">Выбрать</string>
+    <string name="dialog_date_cancel">Отмена</string>
+    <string name="dialog_date_clear">Очистить</string>
+    <string name="field_inr">МНО</string>
+    <string name="field_indication">Показание</string>
+    <string name="label_planned_tactic">Планируемая тактика:</string>
+    <string name="label_antithrombotic_guidance">Памятка по отмене и мост-терапии</string>
+    <string name="disclaimer_clinical">Справочный инструмент. Итоговое решение принимает лечащий врач / анестезиолог.</string>
+</resources>
